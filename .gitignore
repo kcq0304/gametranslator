@@ -1,0 +1,16 @@
+﻿# 密钥文件（切勿提交！）
+.env
+
+# 日志
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+
+# 模型文件
+easyocr_models/
+
+# OS
+.DS_Store
+Thumbs.db

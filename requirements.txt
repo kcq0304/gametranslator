@@ -1,0 +1,27 @@
+﻿# GUI / 截图
+pyautogui>=0.9.53
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# OCR（首次运行自动下载模型）
+easyocr>=1.7.0
+
+# 音频采集
+soundcard>=0.4.0
+numpy>=1.24.0
+
+# 语音识别 WebSocket
+websocket-client>=1.6.0
+
+# 热键
+keyboard>=0.13.5
+
+# HTTP 请求
+requests>=2.31.0
+urllib3>=2.0.0
+
+# 配置
+PyYAML>=6.0
+
+# 环境变量管理（用于 .env 文件保护密钥）
+python-dotenv>=1.0.0

@@ -1,0 +1,41 @@
+﻿# ==========================================
+# Game Translator 配置文件
+# API 密钥通过环境变量或 .env 文件提供，详见 .env.example
+# ==========================================
+
+asr:
+  api_key: ""
+  api_secret: ""
+  appid: ""
+
+translate:
+  provider: baidu
+  api_key: ""
+  secret: ""
+  appid: ""
+  source_lang: auto
+
+ocr:
+  langs:
+  - en
+  - ja
+  - ko
+  - zh
+  model_path: ./easyocr_models
+  use_gpu: false
+  preprocess: false
+  interval: 0.4
+
+ui:
+  window_size: 520x260+100+100
+  opacity: 0.88
+  font_family: 微软雅黑
+  font_size: 11
+
+ocr_region:
+- 821
+- 275
+- 678
+- 134
+
+ui_lang: zh
